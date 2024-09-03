@@ -1,0 +1,22 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Editor & IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Cisco Packet Tracer autosave/lock files
+*.pkt.bak
+*.pkz.bak
