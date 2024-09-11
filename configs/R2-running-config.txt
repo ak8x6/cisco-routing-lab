@@ -1,0 +1,46 @@
+! =============================================================
+! Cisco 1941 Router - R2 Running Configuration
+! Lab: Enterprise Routing Implementation
+! Role: LAN B Gateway + WAN DTE endpoint + RIPv2 Speaker
+! =============================================================
+
+version 15.2
+service timestamps debug datetime msec
+service timestamps log datetime msec
+no service password-encryption
+!
+hostname R2
+!
+! --- Security ---
+enable secret 5 $1$abc$examplehash
+username cisco secret 5 $1$abc$examplehash
+!
+! --- WAN Interface (DTE side) ---
+interface Serial0/0/1
+ description WAN_to_R1_DTE
+ ip address 192.168.20.2 255.255.255.0
+ no shutdown
+!
+! --- LAN Interface (Network B: 192.168.30.0/24) ---
+interface GigabitEthernet0/1
+ description LAN_B_to_Switch
+ ip address 192.168.30.1 255.255.255.0
+ duplex auto
+ speed auto
+ no shutdown
+!
+! --- RIPv2 Dynamic Routing ---
+router rip
+ version 2
+ no auto-summary
+ network 192.168.20.0
+ network 192.168.30.0
+!
+line con 0
+ login local
+!
+line vty 0 4
+ login local
+ transport input all
+!
+end
