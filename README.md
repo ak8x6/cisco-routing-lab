@@ -1,11 +1,7 @@
-# 🌐 Enterprise Routing Implementation
+# Enterprise Routing Implementation
 ### Configuring Inter-LAN Communication over a WAN Serial Link
 
-![Cisco IOS](https://img.shields.io/badge/Cisco-IOS-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![RIPv2](https://img.shields.io/badge/Protocol-RIPv2-green?style=for-the-badge)
-![Static Routing](https://img.shields.io/badge/Routing-Static%20%26%20Dynamic-orange?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge)
-[![GitHub](https://img.shields.io/badge/GitHub-ak8x6-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ak8x6)
+Two isolated LANs, two Cisco 1941 routers, one WAN serial link — taken from bare hardware to verified end-to-end reachability, first with static routing and then with RIPv2.
 
 ---
 
@@ -89,11 +85,10 @@ All router configuration was done via console cable (PuTTY, 9600 baud) — not o
 ## 📂 Repository Structure
 
 ```
-Enterprise-Routing-Implementation/
+cisco-routing-lab/
 │
 ├── README.md                                      ← Project overview (here)
 ├── Enterprise-Routing-Implementation.pdf          ← Full technical documentation & screenshots
-├── LAB-NOTES.md                                   ← IOS command reference & troubleshooting checklist
 ├── configs/
 │   ├── R1-running-config.txt                      ← R1 complete IOS configuration
 │   └── R2-running-config.txt                      ← R2 complete IOS configuration
@@ -141,4 +136,4 @@ Enterprise-Routing-Implementation/
 
 **Ahmad Kassem**
 - GitHub: [@ak8x6](https://github.com/ak8x6)
-- Repository: [Enterprise-Routing-Implementation](https://github.com/ak8x6/Enterprise-Routing-Implementation)
+- Repository: [cisco-routing-lab](https://github.com/ak8x6/cisco-routing-lab)
